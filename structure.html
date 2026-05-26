@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Строение чёрного ягуара — интерактивная схема." />
+  <title>Строение — чёрный ягуар</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="page-structure">
+  <header class="header">
+    <a href="index.html" class="header__logo" aria-label="На главную">
+      <img src="images/logo-icon.png" alt="" width="56" height="28" />
+      <span>Panthera onca</span>
+    </a>
+    <nav class="nav-desktop" aria-label="Основная навигация">
+      <a href="index.html">Главная</a>
+      <a href="structure.html" class="is-current">Строение</a>
+      <a href="reproduction.html">Размножение</a>
+      <a href="habitat.html">Ареал</a>
+      <a href="food.html">Питание</a>
+      <a href="facts.html">Факты</a>
+      <a href="art.html">След в искусстве</a>
+    </nav>
+    <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <nav aria-label="Мобильная навигация">
+      <a href="index.html">Главная</a>
+      <a href="structure.html">Строение</a>
+      <a href="reproduction.html">Размножение</a>
+      <a href="habitat.html">Ареал</a>
+      <a href="food.html">Питание</a>
+      <a href="facts.html">Факты</a>
+      <a href="art.html">След в искусстве</a>
+    </nav>
+  </div>
+
+  <main class="page">
+    <div class="structure-hero">
+      <h1 class="section__title section__title--center">Строение</h1>
+    </div>
+
+    <div class="structure-diagram" role="img" aria-label="Интерактивная схема строения ягуара">
+      <img class="structure-diagram__img" src="images/строение 1.png" alt="Чёрный ягуар, схема для разметки частей тела" width="900" height="600" />
+
+      <button type="button" class="structure-dot structure-dot--head dot-head" data-part="head" aria-label="Череп"></button>
+      <button type="button" class="structure-dot structure-dot--body dot-body" data-part="body" aria-label="Туловище"></button>
+      <button type="button" class="structure-dot structure-dot--leg dot-leg" data-part="leg" aria-label="Лапа"></button>
+    </div>
+
+    <div class="structure-callouts" aria-live="polite">
+      <p class="structure-callout" data-part="head">Череп</p>
+      <p class="structure-callout" data-part="body">Туловище</p>
+      <p class="structure-callout" data-part="leg">Лапа</p>
+    </div>
+
+    <div class="anatomy-row">
+      <img src="images/image 11.png" alt="Мускулатура задних лап" loading="lazy" />
+      <img src="images/image 9.png" alt="Скелет ягуара" loading="lazy" />
+      <img src="images/image 10.png" alt="Рентген передней части" loading="lazy" />
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__social" aria-label="Социальные сети">
+        <a href="https://vk.com/club708996" target="_blank" rel="noopener noreferrer" title="ВКонтакте">VK</a>
+        <a href="https://t.me/lenzoopark" target="_blank" rel="noopener noreferrer" title="Telegram">TG</a>
+        <a href="https://rutube.ru/channel/76112314/" target="_blank" rel="noopener noreferrer" title="Rutube">RT</a>
+      </div>
+      <div class="footer__center">
+        <a href="https://www.vhutein.ru" target="_blank" rel="noopener noreferrer" title="СПбГХПА им. А. Л. Штиглица"><img src="images/Rectangle 20.png" alt="Логотип вуза" height="48" /></a>
+        <a href="http://www.spbzoo.ru" target="_blank" rel="noopener noreferrer" title="Ленинградский зоопарк"><img src="images/Rectangle 21.png" alt="Логотип зоопарка" height="48" /></a>
+        <a href="http://www.spbzoo.ru" target="_blank" rel="noopener noreferrer" aria-label="Ленинградский зоопарк"><img src="images/logo-icon.png" alt="" height="40" class="footer__jaguar-icon" /></a>
+      </div>
+      <a href="https://t.me/lenzoopark" class="footer__credit" target="_blank" rel="noopener noreferrer">nu.dr.hene</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Чёрный ягуар — меланистический ягуар." />
+  <title>Чёрный ягуар</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/main-page.css" />
+</head>
+<body class="page-main">
+  <header class="header">
+    <img class="header__bg layer" src="images/bg-header.png" alt="" width="1512" height="81" />
+    <a href="index.html" class="header__logo-wrap" aria-label="На главную">
+      <img class="header__logo-icon" src="images/logo-icon.png" alt="" width="56" height="28" />
+      <span class="header__logo-text">
+        <span>Чёрный</span>
+        <span>ягуар</span>
+      </span>
+    </a>
+    <nav class="nav-desktop" aria-label="Навигация">
+      <a href="#classification">Классификация</a>
+      <a href="structure.html">Строение</a>
+      <a href="reproduction.html">Размножение</a>
+      <a href="habitat.html">Ареал</a>
+      <a href="food.html">Питание</a>
+      <a href="enemies.html">Враги</a>
+      <a href="art.html">След в искусстве</a>
+    </nav>
+    <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+      <img src="images/burger-icon.png" alt="" width="32" height="32" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+      <span class="burger__fallback" aria-hidden="true"><span></span><span></span><span></span></span>
+    </button>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <nav aria-label="Мобильное меню">
+      <a href="#classification">Классификация</a>
+      <a href="structure.html">Строение</a>
+      <a href="reproduction.html">Размножение</a>
+      <a href="habitat.html">Ареал</a>
+      <a href="food.html">Питание</a>
+      <a href="enemies.html">Враги</a>
+      <a href="art.html">След в искусстве</a>
+    </nav>
+  </div>
+
+  <main class="main-stage" id="main-stage">
+    <!-- Hero -->
+    <img class="layer hero-jungle" src="images/джунгли фигма 1.png" alt="" width="1360" height="763" />
+    <img class="layer hero-jaguar" src="images/сайт ягуар 1.png" alt="" width="533" height="754" />
+    <img class="layer hero-leaves" src="images/листьяфигма 1.png" alt="" width="693" height="567" />
+    <h1 class="hero-title">Чёрный ягуар</h1>
+    <p class="hero-subtitle">Тень джунглей</p>
+
+    <!-- Description -->
+    <img class="layer desc-eyes reveal-scroll" data-reveal="desc-1" src="images/глаза1 1.png" alt="Взгляд чёрного ягуара" width="476" height="664" />
+    <h2 class="desc-h1 reveal-scroll" data-reveal="desc-1">Он видит тебя первым</h2>
+    <p class="desc-p1 reveal-scroll" data-reveal="desc-1">В густых зарослях Амазонии меланистический ягуар почти невидим. Чёрная шкура скрывает розетки — они проступают только там, где сквозь листву пробивается свет.</p>
+    <img class="layer desc-pair reveal-scroll reveal-scroll--delay" data-reveal="desc-2" src="images/пара 1.png" alt="Пятнистый и чёрный ягуар" width="420" height="520" />
+    <h2 class="desc-h2 reveal-scroll" data-reveal="desc-2">Красота, которую видит только свет</h2>
+    <p class="desc-p2 reveal-scroll" data-reveal="desc-2">Розетки на шкуре не исчезают — они проявляются в определённом освещении, словно тайный узор, известный лишь солнцу и дождю.</p>
+
+    <!-- Classification -->
+    <img class="layer class-moon reveal-scroll" data-reveal="class" id="classification" src="images/image 48.png" alt="" width="553" height="982" />
+    <img class="layer class-deco reveal-scroll" data-reveal="class" src="images/Rectangle 20.png" alt="" width="646" height="443" />
+    <img class="layer class-roar reveal-scroll" data-reveal="class" src="images/рот 1.png" alt="Чёрный ягуар" width="591" height="716" />
+    <h2 class="class-title reveal-scroll" data-reveal="class">Классификация</h2>
+    <ul class="taxonomy reveal-scroll" data-reveal="class" aria-label="Научная классификация">
+      <li class="tax-1"><span>Царство</span><span class="tax-val">Животные</span></li>
+      <li class="tax-2"><span>Тип</span><span class="tax-val">Хордовые</span></li>
+      <li class="tax-3"><span>Класс</span><span class="tax-val">Млекопитающие</span></li>
+      <li class="tax-4"><span>Отряд</span><span class="tax-val">Хищные</span></li>
+      <li class="tax-5"><span>Семейство</span><span class="tax-val">Кошачьи</span></li>
+      <li class="tax-6"><span>Род</span><span class="tax-val">Пантеры</span></li>
+      <li class="tax-7"><span>Вид</span><span class="tax-val">Ягуар</span></li>
+    </ul>
+    <img class="layer class-banner reveal-scroll" data-reveal="class" src="images/image 45.png" alt="" width="959" height="170" />
+
+    <!-- Footer -->
+    <img class="layer footer-bg" src="images/bg-footer.png" alt="" width="846" height="224" />
+    <a class="layer-footer footer-uni" href="https://www.vhutein.ru" target="_blank" rel="noopener noreferrer" title="СПбГХПА им. А. Л. Штиглица">
+      <img src="images/Group 3.png" alt="Вуз" width="272" height="186" />
+    </a>
+    <a class="layer-footer footer-tg" href="https://t.me/lenzoopark" target="_blank" rel="noopener noreferrer" title="Telegram">
+      <img src="images/Group 2.png" alt="Telegram" width="244" height="223" />
+    </a>
+    <a class="layer-footer footer-rt" href="https://rutube.ru/channel/76112314/" target="_blank" rel="noopener noreferrer" title="Rutube">
+      <img src="images/Group 1.png" alt="Rutube" width="552" height="191" />
+    </a>
+    <a class="layer-footer footer-zoo" href="http://www.spbzoo.ru" target="_blank" rel="noopener noreferrer" title="Ленинградский зоопарк">
+      <img src="images/зоопарк лого 1.png" alt="Зоопарк" width="411" height="190" />
+    </a>
+    <a class="layer-footer footer-credit" href="https://t.me/lenzoopark" target="_blank" rel="noopener noreferrer" title="nu.dr.hene">
+      <img src="images/Vector.png" alt="nu.dr.hene" width="162" height="28" />
+    </a>
+  </main>
+
+  <script src="js/main.js"></script>
+  <script src="js/main-page.js"></script>
+</body>
+</html>

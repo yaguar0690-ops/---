@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Враги — чёрный ягуар</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="header__logo" aria-label="На главную">
+      <img class="header__logo-icon" src="images/logo-icon.png" alt="" width="56" height="28" />
+      <span class="header__logo-text">Чёрный<br />ягуар</span>
+    </a>
+    <nav class="nav-desktop" aria-label="Навигация">
+      <a href="index.html#classification">Классификация</a>
+      <a href="structure.html">Строение</a>
+      <a href="reproduction.html">Размножение</a>
+      <a href="habitat.html">Ареал</a>
+      <a href="food.html">Питание</a>
+      <a href="enemies.html" class="is-current">Враги</a>
+      <a href="art.html">След в искусстве</a>
+    </nav>
+    <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <nav>
+      <a href="index.html#classification">Классификация</a>
+      <a href="structure.html">Строение</a>
+      <a href="reproduction.html">Размножение</a>
+      <a href="habitat.html">Ареал</a>
+      <a href="food.html">Питание</a>
+      <a href="enemies.html">Враги</a>
+      <a href="art.html">След в искусстве</a>
+    </nav>
+  </div>
+  <main class="page section enemies" style="padding-top: 120px; min-height: 80vh;">
+    <div class="section__inner">
+      <h1 class="section__title section__title--center">Враги</h1>
+      <div class="enemies__layout">
+        <div class="enemy-pill enemy-pill--human enemy-card enemy-card--human">
+          <img class="enemy-card__silhouette" src="images/врагичеловек 1.png" alt="" />
+          <img class="enemy-card__glow" src="images/image 17.png" alt="" aria-hidden="true" />
+          <span class="enemy-pill__label">Человек</span>
+        </div>
+        <div class="enemy-pill enemy-pill--caiman enemy-card enemy-card--caiman">
+          <img class="enemy-card__silhouette" src="images/кайман 1.png" alt="" />
+          <img class="enemy-card__glow" src="images/image 16.png" alt="" aria-hidden="true" />
+          <span class="enemy-pill__label">Кайман</span>
+        </div>
+        <figure class="enemies__jaguar">
+          <img src="images/врагистоя 1.png" alt="Чёрный ягуар" />
+        </figure>
+        <div class="enemy-card enemy-card--puma enemies__puma">
+          <img class="enemy-card__silhouette" src="images/пума 1.png" alt="Пума" />
+          <img class="enemy-card__glow" src="images/image 17.png" alt="" aria-hidden="true" />
+          <span class="enemy-pill__label">Пума</span>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script src="js/main.js"></script>
+</body>
+</html>
